@@ -1,0 +1,6 @@
+com\hotel\model\Customer.class
+com\hotel\model\Room.class
+com\hotel\service\HotelService.class
+com\hotel\model\RoomType.class
+com\hotel\model\TransactionRecord.class
+com\hotel\ui\HotelManagementApp.class
